@@ -1,0 +1,12 @@
+# Videos originales y exportados (archivos grandes, no versionar)
+*.AVI
+*.avi
+*.mp4
+*.MP4
+
+# Proyectos OpenShot (generados localmente)
+*.osp
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
